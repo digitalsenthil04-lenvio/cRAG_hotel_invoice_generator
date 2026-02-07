@@ -1,0 +1,2 @@
+Booking ID: GP123
+Advance paid: 5000

@@ -1,0 +1,3 @@
+Booking ID: GP123
+Restaurant: 2000
+Minibar: 800

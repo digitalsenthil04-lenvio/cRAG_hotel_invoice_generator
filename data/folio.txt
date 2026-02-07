@@ -1,0 +1,2 @@
+Booking ID: GP123
+Room charge for 3 nights: 12000

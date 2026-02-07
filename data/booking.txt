@@ -1,0 +1,5 @@
+Booking ID: GP123
+Guest: Arun Kumar
+Check-in: 12 Jan 2026
+Check-out: 15 Jan 2026
+Room Rate: 4000 per night
